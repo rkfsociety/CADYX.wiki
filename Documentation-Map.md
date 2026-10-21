@@ -1,3 +1,5 @@
+[Русский](#русский) · [English](#english) · [Source](https://github.com/rkfsociety/CADYX/blob/main/docs/README.md)
+
 # CADYX documentation map
 
 [Русский](#русский) · [English](#english)
@@ -8,34 +10,34 @@
 
 ### Начало работы
 
-- [Запуск и эксплуатация на русском](https://github.com/rkfsociety/CADYX/blob/main/docs/operations.ru.md) / [English](https://github.com/rkfsociety/CADYX/blob/main/docs/operations.md): установка Windows x64, сеть, MCP и проверки.
-- [Подготовка к публикации](https://github.com/rkfsociety/CADYX/blob/main/PUBLISHING.md#русский), [участие в разработке](https://github.com/rkfsociety/CADYX/blob/main/CONTRIBUTING.md#русский), [безопасность](https://github.com/rkfsociety/CADYX/blob/main/SECURITY.md#русский).
+- [Запуск и эксплуатация на русском](RU-docs-operations) / [English](EN-docs-operations): установка Windows x64, сеть, MCP и проверки.
+- [Подготовка к публикации](Publication-Readiness#русский), [участие в разработке](Contribution-Guide#русский), [безопасность](Security-Policy#русский).
 - [Правила агента](https://github.com/rkfsociety/CADYX/blob/main/AGENTS.md), [CADYX Operator](https://github.com/rkfsociety/CADYX/blob/main/.agents/skills/cadyx-operator/SKILL.md).
-- [Архитектура](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/architecture.md), [viewport API EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/viewport-api.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/viewport-api.ru.md), [хранение и миграции EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-format-v1.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-format-v1.ru.md).
-- [Отмена Agent Runtime](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/agent-runtime-execution.md), [компактная инспекция](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/compact-inspection.md), [проверка проекта](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.md).
+- [Архитектура EN](EN-Architecture) · [RU](RU-Architecture), [viewport API EN](EN-codex-docs-viewport-api) · [RU](RU-codex-docs-viewport-api), [хранение и миграции EN](EN-codex-docs-project-format-v1) · [RU](RU-codex-docs-project-format-v1).
+- [Отмена Agent Runtime](EN-codex-docs-agent-runtime-execution), [компактная инспекция](EN-codex-docs-compact-inspection), [проверка проекта](EN-codex-docs-project-checks).
 
 ### Контракты по темам
 
 | Область | Документация |
 | --- | --- |
-| Плоскости эскизов, документ v12 | [XY/XZ/YZ, CUSTOM и FACE](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-workplanes.md) |
-| Профили и зависимые тела | [Базовый контракт v7](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.md), [сложные тела EN](https://github.com/rkfsociety/CADYX/blob/main/docs/advanced-solid-modeling.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/advanced-solid-modeling.ru.md), [трассировка кривых EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/curve-editing.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/curve-editing.ru.md) |
-| Параметры и перестроение | [Документ v8 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.ru.md) |
-| Сборки, сопряжения и материалы | [v9 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.ru.md), [v10 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.ru.md), [v11 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.ru.md) |
-| Масса и зазоры сборки | [Масса EN](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-mass.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-mass.ru.md), [положения EN](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-fit.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-fit.ru.md) |
-| Проверка геометрии | [Инженерные проверки EN](https://github.com/rkfsociety/CADYX/blob/main/docs/engineering-validation.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/engineering-validation.ru.md), [спецификации модели EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/model-specifications.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/model-specifications.ru.md), [проверка проекта EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.ru.md) |
-| История ревизий | [Сравнение моделей EN](https://github.com/rkfsociety/CADYX/blob/main/docs/revision-comparison.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/revision-comparison.ru.md) |
-| Реконструкция по сканам | [Сетка → CAD EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/scan-reverse-engineering.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/scan-reverse-engineering.ru.md), [STL-референсы EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/stl-reference.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/stl-reference.ru.md) |
-| Облака точек | [Обработка EN](https://github.com/rkfsociety/CADYX/blob/main/docs/point-cloud-processing.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/point-cloud-processing.ru.md) |
-| Треугольные сетки | [Обработка EN](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-processing.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-processing.ru.md) |
-| Опоры для реконструкции | [Распознавание EN](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-recognition.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-recognition.ru.md) |
-| Стандартные детали | [Каталог EN](https://github.com/rkfsociety/CADYX/blob/main/docs/standard-part-catalog.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/standard-part-catalog.ru.md) |
+| Плоскости эскизов, документ v12 | [XY/XZ/YZ, CUSTOM и FACE](EN-docs-sketch-workplanes) |
+| Профили и зависимые тела | [Базовый контракт v7](EN-codex-docs-document-model-v7), [сложные тела EN](EN-docs-advanced-solid-modeling) · [RU](RU-docs-advanced-solid-modeling), [трассировка кривых EN](EN-codex-docs-curve-editing) · [RU](RU-codex-docs-curve-editing) |
+| Параметры и перестроение | [Документ v8 EN](EN-codex-docs-document-model-v8) · [RU](RU-codex-docs-document-model-v8) |
+| Сборки, сопряжения и материалы | [v9 EN](EN-codex-docs-document-model-v9) · [RU](RU-codex-docs-document-model-v9), [v10 EN](EN-codex-docs-document-model-v10) · [RU](RU-codex-docs-document-model-v10), [v11 EN](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11) |
+| Масса и зазоры сборки | [Масса EN](EN-docs-assembly-mass) · [RU](RU-docs-assembly-mass), [положения EN](EN-docs-assembly-fit) · [RU](RU-docs-assembly-fit) |
+| Проверка геометрии | [Инженерные проверки EN](EN-docs-engineering-validation) · [RU](RU-docs-engineering-validation), [спецификации модели EN](EN-codex-docs-model-specifications) · [RU](RU-codex-docs-model-specifications), [проверка проекта EN](EN-codex-docs-project-checks) · [RU](RU-codex-docs-project-checks) |
+| История ревизий | [Сравнение моделей EN](EN-docs-revision-comparison) · [RU](RU-docs-revision-comparison) |
+| Реконструкция по сканам | [Сетка → CAD EN](EN-codex-docs-scan-reverse-engineering) · [RU](RU-codex-docs-scan-reverse-engineering), [STL-референсы EN](EN-codex-docs-stl-reference) · [RU](RU-codex-docs-stl-reference) |
+| Облака точек | [Обработка EN](EN-docs-point-cloud-processing) · [RU](RU-docs-point-cloud-processing) |
+| Треугольные сетки | [Обработка EN](EN-docs-mesh-processing) · [RU](RU-docs-mesh-processing) |
+| Опоры для реконструкции | [Распознавание EN](EN-docs-mesh-recognition) · [RU](RU-docs-mesh-recognition) |
+| Стандартные детали | [Каталог EN](EN-docs-standard-part-catalog) · [RU](RU-docs-standard-part-catalog) |
 | Отложенные инструменты | [Backlog эскизов — не список реализованного](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-tools-backlog.md) |
-| Revopoint | [Инструменты сканера — EN, RU в процессе](https://github.com/rkfsociety/CADYX/blob/main/tools/revopoint/README.md), [калибровка RU/EN](https://github.com/rkfsociety/CADYX/blob/main/tools/revopoint/calibration/README.md) |
+| Revopoint | [Инструменты сканера — EN, RU в процессе](EN-Revopoint-Tools), [калибровка RU/EN](Scanner-Calibration) |
 
 ### Версии и достоверность
 
-Исторические [v4 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v4.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v4.ru.md), [v5 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v5.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v5.ru.md), [v6 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.ru.md) и [v7 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.ru.md) описывают последовательные изменения эскизов, геометрии и импорта. [v8](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.ru.md) добавила параметры; [v9](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.ru.md) — граф сборки v1; [v10](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.ru.md) — сопряжения и граф v2; [v11](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.ru.md) — материалы и граф v3; [v12](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v12.md) — сохраняемые системы координат эскизов.
+Исторические [v4 EN](EN-codex-docs-document-model-v4) · [RU](RU-codex-docs-document-model-v4), [v5 EN](EN-codex-docs-document-model-v5) · [RU](RU-codex-docs-document-model-v5), [v6 EN](EN-Document-Model-v6) · [RU](RU-Document-Model-v6) и [v7 EN](EN-codex-docs-document-model-v7) · [RU](RU-codex-docs-document-model-v7) описывают последовательные изменения эскизов, геометрии и импорта. [v8](RU-codex-docs-document-model-v8) добавила параметры; [v9](RU-codex-docs-document-model-v9) — граф сборки v1; [v10](RU-codex-docs-document-model-v10) — сопряжения и граф v2; [v11](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11) — материалы и граф v3; [v12](Document-Model-v12) — сохраняемые системы координат эскизов.
 
 Текущие команды доступны через `GET /api/v1/agent/capabilities`, ограниченная инспекция — через `GET /api/v1/agent/projects/{id}/inspection`. [CI](https://github.com/rkfsociety/CADYX/blob/main/.github/workflows/ci.yml) содержит source-проверки и нативные Windows-проверки. Документационная правка не подтверждает прохождение нативных тестов.
 
@@ -51,41 +53,41 @@ README, эта карта, руководства участия, безопас
 
 ## Get started and operate
 
-- [Setup and operations](https://github.com/rkfsociety/CADYX/blob/main/docs/operations.md): Windows x64 setup, authentication, operator MCP integration, CI entry points.
-- [Publication readiness gate](https://github.com/rkfsociety/CADYX/blob/main/PUBLISHING.md): security, third-party rights, Git history and CI evidence required before opening the repository or releasing software.
-- [Contributing](https://github.com/rkfsociety/CADYX/blob/main/CONTRIBUTING.md), [security](https://github.com/rkfsociety/CADYX/blob/main/SECURITY.md) and [agent instructions](https://github.com/rkfsociety/CADYX/blob/main/AGENTS.md).
+- [Setup and operations](EN-docs-operations): Windows x64 setup, authentication, operator MCP integration, CI entry points.
+- [Publication readiness gate](Publication-Readiness): security, third-party rights, Git history and CI evidence required before opening the repository or releasing software.
+- [Contributing](Contribution-Guide), [security](Security-Policy) and [agent instructions](https://github.com/rkfsociety/CADYX/blob/main/AGENTS.md).
 - [CADYX Operator skill](https://github.com/rkfsociety/CADYX/blob/main/.agents/skills/cadyx-operator/SKILL.md): modeling operations via Agent API/MCP, without browser automation.
-- [Project architecture](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/architecture.md), [viewport contract](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/viewport-api.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/viewport-api.ru.md), [project persistence/migrations](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-format-v1.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-format-v1.ru.md).
-- [Agent Runtime cancellation](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/agent-runtime-execution.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/agent-runtime-execution.ru.md), [compact inspection](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/compact-inspection.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/compact-inspection.ru.md), [project checks](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.ru.md).
-- Russian scan reverse-engineering contract: [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/scan-reverse-engineering.ru.md).
+- [Project architecture](EN-Architecture) · [RU](RU-Architecture), [viewport contract](EN-codex-docs-viewport-api) · [RU](RU-codex-docs-viewport-api), [project persistence/migrations](EN-codex-docs-project-format-v1) · [RU](RU-codex-docs-project-format-v1).
+- [Agent Runtime cancellation](EN-codex-docs-agent-runtime-execution) · [RU](RU-codex-docs-agent-runtime-execution), [compact inspection](EN-codex-docs-compact-inspection) · [RU](RU-codex-docs-compact-inspection), [project checks](EN-codex-docs-project-checks) · [RU](RU-codex-docs-project-checks).
+- Russian scan reverse-engineering contract: [RU](RU-codex-docs-scan-reverse-engineering).
 
 ## Current capabilities by topic
 
 | Area | Contract |
 | --- | --- |
-| Sketch work planes, Document v12 | [Named YZ, CUSTOM and FACE EN](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-workplanes.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-workplanes.ru.md) |
-| Sketch profiles and dependent solids | [Document v7 base contract](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.ru.md), [advanced solids](https://github.com/rkfsociety/CADYX/blob/main/docs/advanced-solid-modeling.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/docs/advanced-solid-modeling.ru.md), [curve tracing](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/curve-editing.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/curve-editing.ru.md) |
-| Parameters and atomic rebuilds | [Document v8](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.ru.md) |
-| Assembly graph, mates, materials | [v9 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.ru.md), [v10 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.ru.md), [v11 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.ru.md) |
-| Assembly properties and fit | [Mass/inertia](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-mass.md), [discrete-pose fit](https://github.com/rkfsociety/CADYX/blob/main/docs/assembly-fit.md) |
-| Geometry verification | [Engineering validation](https://github.com/rkfsociety/CADYX/blob/main/docs/engineering-validation.md), [model specifications](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/model-specifications.md), [project checks](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/project-checks.md) |
-| Revision history and comparison | [Revision diff](https://github.com/rkfsociety/CADYX/blob/main/docs/revision-comparison.md) |
-| PLY/scan reverse engineering | [Mesh-based scan-to-CAD](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/scan-reverse-engineering.md), [STL references](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/stl-reference.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/stl-reference.ru.md) |
-| Point-only cloud cleanup and history | [Processing tools and persisted stages](https://github.com/rkfsociety/CADYX/blob/main/docs/point-cloud-processing.md) |
-| Triangle-mesh cleanup and smoothing | [Agent mesh processing](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-processing.md) |
-| Reconstruction datums, sections and support curves | [Mesh recognition](https://github.com/rkfsociety/CADYX/blob/main/docs/mesh-recognition.md) |
-| Catalog and standard parts | [Standard-part presets](https://github.com/rkfsociety/CADYX/blob/main/docs/standard-part-catalog.md) |
+| Sketch work planes, Document v12 | [Named YZ, CUSTOM and FACE EN](EN-docs-sketch-workplanes) · [RU](RU-docs-sketch-workplanes) |
+| Sketch profiles and dependent solids | [Document v7 base contract](EN-codex-docs-document-model-v7) · [RU](RU-codex-docs-document-model-v7), [advanced solids](EN-docs-advanced-solid-modeling) · [RU](RU-docs-advanced-solid-modeling), [curve tracing](EN-codex-docs-curve-editing) · [RU](RU-codex-docs-curve-editing) |
+| Parameters and atomic rebuilds | [Document v8](EN-codex-docs-document-model-v8) · [RU](RU-codex-docs-document-model-v8) |
+| Assembly graph, mates, materials | [v9 EN](EN-codex-docs-document-model-v9) · [RU](RU-codex-docs-document-model-v9), [v10 EN](EN-codex-docs-document-model-v10) · [RU](RU-codex-docs-document-model-v10), [v11 EN](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11) |
+| Assembly properties and fit | [Mass/inertia](EN-docs-assembly-mass), [discrete-pose fit](EN-docs-assembly-fit) |
+| Geometry verification | [Engineering validation](EN-docs-engineering-validation), [model specifications](EN-codex-docs-model-specifications), [project checks](EN-codex-docs-project-checks) |
+| Revision history and comparison | [Revision diff](EN-docs-revision-comparison) |
+| PLY/scan reverse engineering | [Mesh-based scan-to-CAD](EN-codex-docs-scan-reverse-engineering), [STL references](EN-codex-docs-stl-reference) · [RU](RU-codex-docs-stl-reference) |
+| Point-only cloud cleanup and history | [Processing tools and persisted stages](EN-docs-point-cloud-processing) |
+| Triangle-mesh cleanup and smoothing | [Agent mesh processing](EN-docs-mesh-processing) |
+| Reconstruction datums, sections and support curves | [Mesh recognition](EN-docs-mesh-recognition) |
+| Catalog and standard parts | [Standard-part presets](EN-docs-standard-part-catalog) |
 | Backlog, not implemented feature list | [Sketch tool backlog](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-tools-backlog.md) |
-| Revopoint scanner tooling | [Scanner README — EN, RU in progress](https://github.com/rkfsociety/CADYX/blob/main/tools/revopoint/README.md), [calibration notes RU/EN](https://github.com/rkfsociety/CADYX/blob/main/tools/revopoint/calibration/README.md) |
+| Revopoint scanner tooling | [Scanner README — EN, RU in progress](EN-Revopoint-Tools), [calibration notes RU/EN](Scanner-Calibration) |
 
 ## Version history (not current-limit declarations)
 
-- [Document v4](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v4.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v4.ru.md), [v5](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v5.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v5.ru.md), [v6](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.ru.md), [v7 EN](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v7.ru.md): successive sketch, geometry, import, and feature contracts.
-- [Document v8](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v8.md): named parameters and rebuilds.
-- [Document v9](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v9.md): assembly graph v1.
-- [Document v10](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v10.md): assembly mates, graph v2.
-- [Document v11](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.md) · [RU](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v11.ru.md): material records, graph v3.
-- [Document v12](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v12.md): current-schema entry point and [persistent work-plane frames](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-workplanes.md).
+- [Document v4](EN-codex-docs-document-model-v4) · [RU](RU-codex-docs-document-model-v4), [v5](EN-codex-docs-document-model-v5) · [RU](RU-codex-docs-document-model-v5), [v6](EN-Document-Model-v6) · [RU](RU-Document-Model-v6), [v7 EN](EN-codex-docs-document-model-v7) · [RU](RU-codex-docs-document-model-v7): successive sketch, geometry, import, and feature contracts.
+- [Document v8](EN-codex-docs-document-model-v8): named parameters and rebuilds.
+- [Document v9](EN-codex-docs-document-model-v9): assembly graph v1.
+- [Document v10](EN-codex-docs-document-model-v10): assembly mates, graph v2.
+- [Document v11](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11): material records, graph v3.
+- [Document v12](Document-Model-v12): current-schema entry point and [persistent work-plane frames](EN-docs-sketch-workplanes).
 
 ## Validation and scope
 

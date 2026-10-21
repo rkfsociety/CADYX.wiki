@@ -2,6 +2,8 @@
 
 CADYX is a CAD prototype controlled through the Agent API. The browser is an observation surface; Core owns model state. See the [project overview](Project-Overview), [setup and operations](EN-Operations), [documentation map](Documentation-Map), [contribution guide](Contribution-Guide), [security policy](Security-Policy), and [publication readiness](Publication-Readiness).
 
+- [Architecture](EN-Architecture) · [RU](RU-Architecture)
+
 ## English technical specifications
 
 - [agent-runtime-execution](EN-codex-docs-agent-runtime-execution)
@@ -34,6 +36,6 @@ CADYX is a CAD prototype controlled through the Agent API. The browser is an obs
 
 ## Russian translation status
 
-A full Russian counterpart is now available for [Document Model v6](RU-Document-Model-v6). Russian translations for [architecture](EN-Architecture), [Revopoint tools](EN-Revopoint-Tools), and the [sketch tools backlog](EN-Sketch-Tools-Backlog) are not complete yet.
+A full Russian counterpart is now available for [Document Model v6](RU-Document-Model-v6). Russian translations for [Revopoint tools](EN-Revopoint-Tools), and the [sketch tools backlog](EN-Sketch-Tools-Backlog) are not complete yet.
 
 See the [English Wiki contents](EN-Contents) for the full page list.

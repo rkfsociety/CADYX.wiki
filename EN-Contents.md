@@ -28,4 +28,6 @@
 - [sketch-workplanes](EN-docs-sketch-workplanes)
 - [standard-part-catalog](EN-docs-standard-part-catalog)
 
+- [Architecture](EN-Architecture) · [RU](RU-Architecture)
+
 [Home](Home) · [На русском](RU-Contents)

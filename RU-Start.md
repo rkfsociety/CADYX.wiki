@@ -2,6 +2,8 @@
 
 CADYX — CAD-прототип с управлением через Agent API. Браузер служит для наблюдения, Core владеет состоянием модели. См. [краткий обзор проекта](Project-Overview), [запуск и эксплуатацию](RU-Operations), [карту документации](Documentation-Map), [руководство участника](Contribution-Guide), [политику безопасности](Security-Policy) и [подготовку к публикации](Publication-Readiness).
 
+- [Архитектура CADYX](RU-Architecture)
+
 ## Полные русские версии технических спецификаций
 
 - [agent-runtime-execution](RU-codex-docs-agent-runtime-execution)
@@ -35,7 +37,6 @@ CADYX — CAD-прототип с управлением через Agent API. �
 
 ## Перевод готовится
 
-- [Архитектура — английский оригинал](EN-Architecture).
 - [Инструменты Revopoint — английский оригинал](EN-Revopoint-Tools); имеется только краткий русский обзор.
 - [Backlog эскизных инструментов — английский оригинал](EN-Sketch-Tools-Backlog).
 

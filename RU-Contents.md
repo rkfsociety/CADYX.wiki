@@ -29,4 +29,6 @@
 - [sketch-workplanes](RU-docs-sketch-workplanes)
 - [standard-part-catalog](RU-docs-standard-part-catalog)
 
+- [Архитектура CADYX](RU-Architecture)
+
 [Главная](Home) · [На английском](EN-Contents)
