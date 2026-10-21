@@ -11,6 +11,7 @@ CADYX — CAD-прототип с управлением через Agent API. �
 - [curve-editing](RU-codex-docs-curve-editing)
 - [document-model-v10](RU-codex-docs-document-model-v10)
 - [document-model-v11](RU-codex-docs-document-model-v11)
+- [document-model-v12](RU-Document-Model-v12)
 - [document-model-v4](RU-codex-docs-document-model-v4)
 - [document-model-v5](RU-codex-docs-document-model-v5)
 - [document-model-v6](RU-Document-Model-v6)
@@ -34,10 +35,10 @@ CADYX — CAD-прототип с управлением через Agent API. �
 - [revision-comparison](RU-docs-revision-comparison)
 - [sketch-workplanes](RU-docs-sketch-workplanes)
 - [standard-part-catalog](RU-docs-standard-part-catalog)
+- [sketch-tools-backlog](RU-docs-sketch-tools-backlog)
 
 ## Перевод готовится
 
 - [Инструменты Revopoint — английский оригинал](EN-Revopoint-Tools); имеется только краткий русский обзор.
-- [Backlog эскизных инструментов — английский оригинал](EN-Sketch-Tools-Backlog).
 
 Полный список страниц см. в [русском содержании Wiki](RU-Contents).

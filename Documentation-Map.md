@@ -32,12 +32,12 @@
 | Треугольные сетки | [Обработка EN](EN-docs-mesh-processing) · [RU](RU-docs-mesh-processing) |
 | Опоры для реконструкции | [Распознавание EN](EN-docs-mesh-recognition) · [RU](RU-docs-mesh-recognition) |
 | Стандартные детали | [Каталог EN](EN-docs-standard-part-catalog) · [RU](RU-docs-standard-part-catalog) |
-| Отложенные инструменты | [Backlog эскизов — не список реализованного](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-tools-backlog.md) |
+| Отложенные инструменты | [Backlog эскизов EN](EN-Sketch-Tools-Backlog) · [RU](RU-docs-sketch-tools-backlog) |
 | Revopoint | [Инструменты сканера — EN, RU в процессе](EN-Revopoint-Tools), [калибровка RU/EN](Scanner-Calibration) |
 
 ### Версии и достоверность
 
-Исторические [v4 EN](EN-codex-docs-document-model-v4) · [RU](RU-codex-docs-document-model-v4), [v5 EN](EN-codex-docs-document-model-v5) · [RU](RU-codex-docs-document-model-v5), [v6 EN](EN-Document-Model-v6) · [RU](RU-Document-Model-v6) и [v7 EN](EN-codex-docs-document-model-v7) · [RU](RU-codex-docs-document-model-v7) описывают последовательные изменения эскизов, геометрии и импорта. [v8](RU-codex-docs-document-model-v8) добавила параметры; [v9](RU-codex-docs-document-model-v9) — граф сборки v1; [v10](RU-codex-docs-document-model-v10) — сопряжения и граф v2; [v11](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11) — материалы и граф v3; [v12](Document-Model-v12) — сохраняемые системы координат эскизов.
+Исторические [v4 EN](EN-codex-docs-document-model-v4) · [RU](RU-codex-docs-document-model-v4), [v5 EN](EN-codex-docs-document-model-v5) · [RU](RU-codex-docs-document-model-v5), [v6 EN](EN-Document-Model-v6) · [RU](RU-Document-Model-v6) и [v7 EN](EN-codex-docs-document-model-v7) · [RU](RU-codex-docs-document-model-v7) описывают последовательные изменения эскизов, геометрии и импорта. [v8](RU-codex-docs-document-model-v8) добавила параметры; [v9](RU-codex-docs-document-model-v9) — граф сборки v1; [v10](RU-codex-docs-document-model-v10) — сопряжения и граф v2; [v11](EN-codex-docs-document-model-v11) · [RU](RU-codex-docs-document-model-v11) — материалы и граф v3; [v12 EN](Document-Model-v12) · [RU](RU-Document-Model-v12) — сохраняемые плоскости эскизов.
 
 Текущие команды доступны через `GET /api/v1/agent/capabilities`, ограниченная инспекция — через `GET /api/v1/agent/projects/{id}/inspection`. [CI](https://github.com/rkfsociety/CADYX/blob/main/.github/workflows/ci.yml) содержит source-проверки и нативные Windows-проверки. Документационная правка не подтверждает прохождение нативных тестов.
 
@@ -77,7 +77,7 @@ README, эта карта, руководства участия, безопас
 | Triangle-mesh cleanup and smoothing | [Agent mesh processing](EN-docs-mesh-processing) |
 | Reconstruction datums, sections and support curves | [Mesh recognition](EN-docs-mesh-recognition) |
 | Catalog and standard parts | [Standard-part presets](EN-docs-standard-part-catalog) |
-| Backlog, not implemented feature list | [Sketch tool backlog](https://github.com/rkfsociety/CADYX/blob/main/docs/sketch-tools-backlog.md) |
+| Backlog, not implemented feature list | [Sketch tool backlog EN](EN-Sketch-Tools-Backlog) · [RU](RU-docs-sketch-tools-backlog) |
 | Revopoint scanner tooling | [Scanner README — EN, RU in progress](EN-Revopoint-Tools), [calibration notes RU/EN](Scanner-Calibration) |
 
 ## Version history (not current-limit declarations)

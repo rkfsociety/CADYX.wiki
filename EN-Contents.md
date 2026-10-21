@@ -5,6 +5,7 @@
 - [curve-editing](EN-codex-docs-curve-editing)
 - [document-model-v10](EN-codex-docs-document-model-v10)
 - [document-model-v11](EN-codex-docs-document-model-v11)
+- [document-model-v12](Document-Model-v12)
 - [document-model-v4](EN-codex-docs-document-model-v4)
 - [document-model-v5](EN-codex-docs-document-model-v5)
 - [document-model-v7](EN-codex-docs-document-model-v7)

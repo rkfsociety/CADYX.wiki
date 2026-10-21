@@ -11,6 +11,7 @@ CADYX is a CAD prototype controlled through the Agent API. The browser is an obs
 - [curve-editing](EN-codex-docs-curve-editing)
 - [document-model-v10](EN-codex-docs-document-model-v10)
 - [document-model-v11](EN-codex-docs-document-model-v11)
+- [document-model-v12](Document-Model-v12)
 - [document-model-v4](EN-codex-docs-document-model-v4)
 - [document-model-v5](EN-codex-docs-document-model-v5)
 - [document-model-v7](EN-codex-docs-document-model-v7)
@@ -36,6 +37,6 @@ CADYX is a CAD prototype controlled through the Agent API. The browser is an obs
 
 ## Russian translation status
 
-A full Russian counterpart is now available for [Document Model v6](RU-Document-Model-v6). Russian translations for [Revopoint tools](EN-Revopoint-Tools), and the [sketch tools backlog](EN-Sketch-Tools-Backlog) are not complete yet.
+Full Russian counterparts are available for [Document Model v6](RU-Document-Model-v6), [Document Model v12](RU-Document-Model-v12) and the [sketch tools backlog](RU-docs-sketch-tools-backlog). The [Revopoint tools](EN-Revopoint-Tools) guide is not fully translated yet.
 
 See the [English Wiki contents](EN-Contents) for the full page list.

@@ -5,6 +5,7 @@
 - [curve-editing](RU-codex-docs-curve-editing)
 - [document-model-v10](RU-codex-docs-document-model-v10)
 - [document-model-v11](RU-codex-docs-document-model-v11)
+- [document-model-v12](RU-Document-Model-v12)
 - [document-model-v4](RU-codex-docs-document-model-v4)
 - [document-model-v5](RU-codex-docs-document-model-v5)
 - [document-model-v6](RU-Document-Model-v6)
@@ -28,6 +29,7 @@
 - [revision-comparison](RU-docs-revision-comparison)
 - [sketch-workplanes](RU-docs-sketch-workplanes)
 - [standard-part-catalog](RU-docs-standard-part-catalog)
+- [sketch-tools-backlog](RU-docs-sketch-tools-backlog)
 
 - [Архитектура CADYX](RU-Architecture)
 
