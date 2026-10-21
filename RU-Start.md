@@ -11,6 +11,7 @@ CADYX — CAD-прототип с управлением через Agent API. �
 - [document-model-v11](RU-codex-docs-document-model-v11)
 - [document-model-v4](RU-codex-docs-document-model-v4)
 - [document-model-v5](RU-codex-docs-document-model-v5)
+- [document-model-v6](RU-Document-Model-v6)
 - [document-model-v7](RU-codex-docs-document-model-v7)
 - [document-model-v8](RU-codex-docs-document-model-v8)
 - [document-model-v9](RU-codex-docs-document-model-v9)
@@ -34,7 +35,6 @@ CADYX — CAD-прототип с управлением через Agent API. �
 
 ## Перевод готовится
 
-- [Document Model v6 — английский оригинал](EN-Document-Model-v6); русский файл в репозитории содержит незавершённый перевод.
 - [Архитектура — английский оригинал](EN-Architecture).
 - [Инструменты Revopoint — английский оригинал](EN-Revopoint-Tools); имеется только краткий русский обзор.
 - [Backlog эскизных инструментов — английский оригинал](EN-Sketch-Tools-Backlog).

@@ -1,5 +1,7 @@
 # Document Model v6
 
+[English](EN-Document-Model-v6) · [Русский](RU-Document-Model-v6) · [Source in repository](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.md)
+
 [Полный русский перевод](https://github.com/rkfsociety/CADYX/blob/main/.codex/docs/document-model-v6.ru.md) · [English reference](#english-reference)
 
 ## Русский обзор

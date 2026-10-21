@@ -7,6 +7,7 @@
 - [document-model-v11](RU-codex-docs-document-model-v11)
 - [document-model-v4](RU-codex-docs-document-model-v4)
 - [document-model-v5](RU-codex-docs-document-model-v5)
+- [document-model-v6](RU-Document-Model-v6)
 - [document-model-v7](RU-codex-docs-document-model-v7)
 - [document-model-v8](RU-codex-docs-document-model-v8)
 - [document-model-v9](RU-codex-docs-document-model-v9)
