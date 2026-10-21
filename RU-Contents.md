@@ -29,6 +29,7 @@
 - [revision-comparison](RU-docs-revision-comparison)
 - [sketch-workplanes](RU-docs-sketch-workplanes)
 - [standard-part-catalog](RU-docs-standard-part-catalog)
+- [Revopoint tools](RU-Revopoint-Tools)
 - [sketch-tools-backlog](RU-docs-sketch-tools-backlog)
 
 - [Архитектура CADYX](RU-Architecture)

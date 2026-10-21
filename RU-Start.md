@@ -35,10 +35,7 @@ CADYX — CAD-прототип с управлением через Agent API. �
 - [revision-comparison](RU-docs-revision-comparison)
 - [sketch-workplanes](RU-docs-sketch-workplanes)
 - [standard-part-catalog](RU-docs-standard-part-catalog)
+- [Revopoint tools](RU-Revopoint-Tools)
 - [sketch-tools-backlog](RU-docs-sketch-tools-backlog)
-
-## Перевод готовится
-
-- [Инструменты Revopoint — английский оригинал](EN-Revopoint-Tools); имеется только краткий русский обзор.
 
 Полный список страниц см. в [русском содержании Wiki](RU-Contents).

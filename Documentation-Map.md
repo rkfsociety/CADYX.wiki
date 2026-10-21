@@ -33,7 +33,7 @@
 | Опоры для реконструкции | [Распознавание EN](EN-docs-mesh-recognition) · [RU](RU-docs-mesh-recognition) |
 | Стандартные детали | [Каталог EN](EN-docs-standard-part-catalog) · [RU](RU-docs-standard-part-catalog) |
 | Отложенные инструменты | [Backlog эскизов EN](EN-Sketch-Tools-Backlog) · [RU](RU-docs-sketch-tools-backlog) |
-| Revopoint | [Инструменты сканера — EN, RU в процессе](EN-Revopoint-Tools), [калибровка RU/EN](Scanner-Calibration) |
+| Revopoint | [Инструменты сканера EN](EN-Revopoint-Tools) · [RU](RU-Revopoint-Tools), [калибровка RU/EN](Scanner-Calibration) |
 
 ### Версии и достоверность
 
@@ -78,7 +78,7 @@ README, эта карта, руководства участия, безопас
 | Reconstruction datums, sections and support curves | [Mesh recognition](EN-docs-mesh-recognition) |
 | Catalog and standard parts | [Standard-part presets](EN-docs-standard-part-catalog) |
 | Backlog, not implemented feature list | [Sketch tool backlog EN](EN-Sketch-Tools-Backlog) · [RU](RU-docs-sketch-tools-backlog) |
-| Revopoint scanner tooling | [Scanner README — EN, RU in progress](EN-Revopoint-Tools), [calibration notes RU/EN](Scanner-Calibration) |
+| Revopoint scanner tooling | [Scanner README EN](EN-Revopoint-Tools) · [RU](RU-Revopoint-Tools), [calibration notes RU/EN](Scanner-Calibration) |
 
 ## Version history (not current-limit declarations)
 
